@@ -1,5 +1,5 @@
-import { redirect } from "next/navigation";
+import { StaticFamilyDashboard } from "./static-family-dashboard";
 
 export default function Home() {
-  redirect("/family-tree/graph");
+  return <StaticFamilyDashboard />;
 }
